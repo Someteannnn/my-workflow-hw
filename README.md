@@ -1,6 +1,5 @@
-<<<<<<< HEAD
 # my-workflow-hw
-=======
+
 # Snakemake workflow homework
 
 ## Описание
@@ -29,4 +28,4 @@ snakemake --cores 1
 Sum = 15
 ```
 
->>>>>>> 16b4ee4 (Add workflow)
+
